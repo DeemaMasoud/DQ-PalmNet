@@ -1,0 +1,53 @@
+#python stuff
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+#expo stuff
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+#env files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+#databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+#logs
+*.log
+npm-debug.log*
+
+#model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+#datasets and outputs
+Palm_Workflow/outputs/
+Palm_Workflow/data/
+Palm_Workflow/datasets/
+
+#builds
+*.apk
+*.aab
+*.ipa
+
+#other stuff
+.DS_Store
+Thumbs.db
+
+#old git backup
+.git-backup/
